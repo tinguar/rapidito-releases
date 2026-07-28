@@ -11,7 +11,3 @@ Repositorio **solo de instaladores** para actualizaciones automáticas de [Rapid
 - [Docs en el repo](./docs/README.md)
 - [Wiki](https://github.com/tinguar/rapidito-releases/wiki)
 - [Releases / descargas](https://github.com/tinguar/rapidito-releases/releases)
-
-Código de desarrollo: repo privado (aparte).
-
-> No se publican credenciales ni tokens en este repositorio.
